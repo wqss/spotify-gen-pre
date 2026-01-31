@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html>
+<body style="background-color: #121212; color: white; text-align: center; padding-top: 100px; font-family: sans-serif;">
+
+    <h1>Spotify Generator</h1>
+
+    <div id="sonuc" style="background: #333; color: #1DB954; padding: 20px; width: 300px; margin: 20px auto; border: 2px solid #1DB954; font-size: 20px; font-family: monospace;">
+        BUTONA BASIN
+    </div>
+
+    <button onclick="olustur()" style="background: #1DB954; color: black; padding: 15px 40px; font-weight: bold; border-radius: 20px; border: none; cursor: pointer;">
+        CREATE
+    </button>
+
+    <script>
+        function olustur() {
+            var harfler = "abcdefghijklmnopqrstuvwxyz0123456789";
+            
+            // Rastgele kullanıcı adı (8 karakter)
+            var user = "";
+            for (var i = 0; i < 8; i++) {
+                user += harfler.charAt(Math.floor(Math.random() * harfler.length));
+            }
+
+            // Rastgele şifre (8 karakter)
+            var pass = "";
+            for (var j = 0; j < 8; j++) {
+                pass += harfler.charAt(Math.floor(Math.random() * harfler.length));
+            }
+
+            // Ekrana yazdır
+            document.getElementById("sonuc").innerHTML = user + ":" + pass;
+        }
+    </script>
+
+</body>
+</html>
